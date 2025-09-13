@@ -1,0 +1,17 @@
+{
+  "People": [
+      {"gender": "male", "name": "Dan", "age": 18, "height": 175, "weight": 65, "bench": 65},
+      {"gender": "male", "name": "Daniel", "age": 18, "height": 174, "weight": 60, "bench": 75},
+      {"gender": "male", "name": "Fabian", "age": 19, "height": 168, "weight": 80, "bench": 75},
+      {"gender": "male", "name": "Nicolas", "age": 18, "height": 183, "weight": 60, "bench": 40},
+      {"gender": "male", "name": "Matei", "age": 18, "height": 180, "weight": 79, "bench": 103},
+      {"gender": "male", "name": "Victor", "age": 18, "height": 178, "weight": 75, "bench": 80},
+      {"gender": "male", "name": "Jonathan", "age": 19, "height": 183, "weight": 80, "bench": 85},
+      {"gender": "male", "name": "Johannes", "age": 18, "height": 180, "weight": 65, "bench": 70},
+      {"gender": "female", "name": "Anna", "age": 18, "height": 165, "weight": 64, "bench": 45},
+      {"gender": "female", "name": "Frederikke", "age": 17, "height": 152, "weight": 55, "bench": 30},
+      {"gender": "female", "name": "Isabella", "age": 19, "height": 170, "weight": 60, "bench": 50},
+      {"gender": "female", "name": "Anna", "age": 20, "height": 175, "weight": 74, "bench": 50},
+      {"gender": "female", "name": "Isabella", "age": 21, "height": 155, "weight": 53, "bench": 40}
+  ]
+}
